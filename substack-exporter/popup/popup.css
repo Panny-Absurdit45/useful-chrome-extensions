@@ -6,7 +6,7 @@
 }
 
 body {
-  width: 480px;
+  min-height: 100vh;
   background-color: #FF5400; /* Substack orange */
   padding: 25px;
   color: #ffffff;

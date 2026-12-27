@@ -66,7 +66,7 @@ async function init() {
     res = await chrome.tabs.sendMessage(tabId, { action: 'LIST_CHATS' });
   } catch {
     // Tab opened before the extension was installed or reloaded.
-    await chrome.scripting.executeScript({ target: { tabId }, files: ['content.js'] });
+    await chrome.scripting.executeScript({ target: { tabId }, files: ['gemini-chat-exporter/content.js'] });
     res = await chrome.tabs.sendMessage(tabId, { action: 'LIST_CHATS' });
   }
   allChats = res.chats;

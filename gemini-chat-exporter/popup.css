@@ -6,8 +6,7 @@
 }
 
 body {
-  width: 400px;
-  height: 560px;
+  height: 100vh;
   background-color: #ffffff;
   color: #000000;
   padding: 16px;
@@ -136,7 +135,7 @@ h2 {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 310px;
+  max-width: calc(100vw - 80px);
 }
 
 .download-button {

@@ -1,5 +1,6 @@
 body {
-  width: 240px;
+  min-height: 100vh;
+  box-sizing: border-box;
   margin: 0;
   padding: 14px;
   background-color: #181825;

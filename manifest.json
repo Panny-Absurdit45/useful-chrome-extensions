@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Useful Chrome Extensions",
+  "version": "1.0.0",
+  "description": "Color picker, document downloader and exporters for Gemini, Substack and Gmail in one side panel.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "scripting", "storage", "downloads", "debugger"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Useful Chrome Extensions", "default_icon": "icon128.png" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "icons": { "128": "icon128.png" },
+  "content_scripts": [
+    { "matches": ["https://gemini.google.com/*"], "js": ["gemini-chat-exporter/content.js"], "run_at": "document_idle" }
+  ]
+}

@@ -32,7 +32,7 @@ button.addEventListener('click', async () => {
 
     if (format === 'pdf') {
       await chrome.storage.session.set({ print: { name, lang: post.lang, nodes } });
-      await chrome.tabs.create({ url: chrome.runtime.getURL('print.html') });
+      await chrome.tabs.create({ url: chrome.runtime.getURL('substack-exporter/print.html') });
       return;
     }
 
