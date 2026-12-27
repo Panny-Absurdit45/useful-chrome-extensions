@@ -1,38 +1,77 @@
 # <img src="icon128.png" width="40" align="absmiddle" alt="Icon"> - Useful Chrome Extensions
 
-A few small tools in one Chrome extension. Click the icon to open the side panel, then pick a tool.
+A handful of small tools inside one Chrome extension. Click the icon to open the side panel, then pick a tab: Color Picker, Documents, Gemini, Substack or Gmail.
 
-- **Color Picker**: pick a pixel color from the screen and copy its HEX code
-- **Documents**: find and bulk download PDF, EPUB, MOBI, TXT, DOCX and Google Drive files from a page
-- **Gemini**: export one or more Gemini chats to `.md`, `.txt`, `.csv` or `.json`
-- **Substack**: export the open post to PDF, EPUB, Markdown or plain text
-- **Gmail**: export the emails of a conversation or list to PDF
+## Features
 
-## Screenshots
+- **Color Picker** – pick a pixel color from the screen. The HEX code is copied and the last color is remembered.
+- **Documents** – scans the open page for PDF, EPUB, MOBI, TXT, DOCX and Google Drive files, and downloads the ones you select. Files you already downloaded are marked.
+- **Gemini** – exports the open chat, or several chats at once, to `.md`, `.txt`, `.csv` or `.json`, with or without the original formatting.
+- **Substack** – exports the open post to PDF, EPUB, Markdown or plain text. Formatting and links are optional.
+- **Gmail** – saves the emails of a conversation, or of a list, as PDF files.
 
 ![Color Picker](screenshots/color-picker.png)
+
+## Usage
+
+### Documents
+
+1. Open the page with the files and press **Scan page**.
+2. Check the files you want and press **Download selected**.
+
+If nothing shows up, expand the sections of the page and scan again. **Clear history** forgets what was downloaded.
+
 ![Documents](screenshots/documents.png)
+
+### Gemini
+
+1. Open [Gemini](https://gemini.google.com) with its sidebar visible, then click the **Gemini** tab.
+2. Choose the format, then **Download open chat**, or select some chats and press **Download Selected Chats**.
+
+While several chats are being exported, leave that browser tab alone. If you switch browser tab, click **Gemini** again to refresh the list.
+
 ![Gemini](screenshots/gemini.png)
+
+### Substack
+
+Open a post, choose the format and press **Download Post**. PDF opens the print dialog, where you pick *Save as PDF*. On paid posts only the part you can see gets exported.
+
 ![Substack](screenshots/substack.png)
+
+### Gmail
+
+Open a conversation, or a folder or search, and press **Export to PDF**. If you select some rows, only those are exported. The files end up in `Downloads/Gmail_PDF/`.
+
 ![Gmail](screenshots/gmail.png)
 
-## Install
+## Important notes
+
+- **All sites permission.** Documents and Substack need to read whatever page you're on.
+- **`debugger` permission.** Gmail uses it to print PDFs without the print dialog. It's a powerful permission, so have a look at the code before installing. Chrome shows a debugging notice while the export runs.
+- Gemini and Gmail read the page itself, so they may break when Google changes it.
+- Only download and export what you're allowed to.
+- Not affiliated with Google or Substack.
+
+## Privacy and disclosures
+
+- No accounts, no payments, no ads and no telemetry. Nothing is sent to me.
+- History and options stay in your browser, and the files are saved on your computer.
+- The tools only make the requests they need to get your files and images. Making a Gmail PDF loads the images inside the email, including remote ones.
+
+## Installation
 
 1. Download this repo (`Code` → `Download ZIP`) and unzip it
 2. Open `chrome://extensions` and turn on **Developer mode**
 3. Click **Load unpacked** and select the folder
 
-## About the permissions
+## Development
 
-- **All sites**: the Documents and Substack tools need to read whatever page you're on
-- **`debugger`**: used to print Gmail PDFs without the print dialog. It's a powerful permission, so have a look at the code before installing
+Plain JavaScript with no build step. If you want to change something for whatever you need, edit the files, then reload the extension in `chrome://extensions`. Each tool has its own folder, don't remove any of them or the extension might stop working.
 
-Files are saved on your computer and nothing is sent to me.
+## ⚠️ Disclaimer
 
-## Good to know
-
-The Gemini and Gmail tools read the page, so they may break when Google changes it. Only download and export what you're allowed to. Not affiliated with Google or Substack. Made with AI help, just for fun.
+This extension is still under development: it may have errors and it will change over time.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) – made by [Panny-Absurdit45](https://github.com/Panny-Absurdit45).
