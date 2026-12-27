@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: system-ui, sans-serif; width: 340px; padding: 10px; }
+    h4 { margin-top: 0; }
+    .file-item { display: block; margin: 4px 0; font-size: 12px; word-break: break-all; }
+    .done { opacity: .55; }
+    #controls { margin-bottom: 10px; }
+    button { cursor: pointer; padding: 6px 12px; margin-right: 5px; }
+    #list { max-height: 250px; overflow-y: auto; border: 1px solid #ccc; padding: 5px; }
+    #status { font-size: 12px; }
+    #resetBtn { font-size: 11px; padding: 3px 8px; }
+  </style>
+</head>
+<body>
+  <h4>Document Downloader</h4>
+  <div id="controls">
+    <button id="scanBtn">Scan page</button>
+    <button id="downloadBtn" disabled>Download selected</button>
+  </div>
+  <div id="list">No files scanned yet.</div>
+  <p id="status" role="status"></p>
+  <button id="resetBtn">Clear history</button>
+  <script src="popup.js"></script>
+</body>
+</html>

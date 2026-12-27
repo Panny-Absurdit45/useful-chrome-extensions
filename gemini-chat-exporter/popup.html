@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="main-container">
+    <!-- Format and style -->
+    <div class="top-panel">
+      <div class="column left-col">
+        <h2>file format</h2>
+        <div class="option-group">
+          <label class="custom-option"><input type="radio" name="format" value="csv"><span class="box"></span><span class="label-text">.csv</span></label>
+          <label class="custom-option"><input type="radio" name="format" value="md" checked><span class="box"></span><span class="label-text">.md</span></label>
+          <label class="custom-option"><input type="radio" name="format" value="txt"><span class="box"></span><span class="label-text">.txt</span></label>
+          <label class="custom-option"><input type="radio" name="format" value="json"><span class="box"></span><span class="label-text">.json</span></label>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="column right-col">
+        <h2>keep original<br>formatting?</h2>
+        <div class="formatting-options">
+          <label class="custom-option inline"><input type="radio" name="keep_formatting" value="yes" checked><span class="box"></span><span class="label-text">Yes</span></label>
+          <label class="custom-option inline"><input type="radio" name="keep_formatting" value="no"><span class="box"></span><span class="label-text">No</span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bulk chat selection -->
+    <div class="bulk-section">
+      <h2>select chats to download</h2>
+      <div class="search-bar-container">
+        <input type="text" id="searchInput" placeholder="Search chats...">
+      </div>
+      <div class="select-all-container">
+        <label class="custom-option">
+          <input type="checkbox" id="selectAllCheckbox">
+          <span class="box"></span>
+          <span class="label-text-sm">Select All (<span id="chatCount">0</span>)</span>
+        </label>
+      </div>
+
+      <div class="chat-list" id="chatListContainer">
+        <div class="loading-msg">Looking for chats...</div>
+      </div>
+
+      <p id="status" class="loading-msg" role="status"></p>
+      <button id="currentBtn" class="download-button">Download open chat</button>
+      <button id="downloadBtn" class="download-button">
+        Download Selected Chats
+      </button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

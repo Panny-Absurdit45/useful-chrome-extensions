@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gmail PDF Exporter</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 12px; font-size: 13px; color: #202124; }
+    label { display: block; margin-bottom: 10px; }
+    button { width: 100%; padding: 10px; margin-bottom: 6px; border: 0; border-radius: 4px; background: #1a73e8; color: #fff; font-weight: 600; cursor: pointer; }
+    button:disabled { background: #dadce0; cursor: default; }
+    #status { white-space: pre-wrap; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <p>Open a conversation, or a list (folder or search). If you select rows in a list, only those are exported.</p>
+  <label><input id="quoted" type="checkbox"> Include quoted text</label>
+  <button id="start">Export to PDF</button>
+  <button id="stop" hidden>Stop</button>
+  <div id="status"></div>
+
+  <script src="gmail.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Substack Post Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="column left-column">
+      <label class="custom-option"><input type="radio" name="format" value="pdf" checked><span class="square-box"></span><span class="label-text">.pdf</span></label>
+      <label class="custom-option"><input type="radio" name="format" value="epub"><span class="square-box"></span><span class="label-text">.epub</span></label>
+      <label class="custom-option"><input type="radio" name="format" value="md"><span class="square-box"></span><span class="label-text">.md</span></label>
+      <label class="custom-option"><input type="radio" name="format" value="txt"><span class="square-box"></span><span class="label-text">.txt</span></label>
+    </div>
+
+    <div class="vertical-divider"></div>
+
+    <div class="column right-column">
+      <label class="custom-option"><input type="checkbox" id="formatting" checked><span class="square-box"></span><span class="label-text">Keep original formatting</span></label>
+      <label class="custom-option"><input type="checkbox" id="links" checked><span class="square-box"></span><span class="label-text">Include hyperlinks</span></label>
+      <hr class="horizontal-divider">
+      <button id="download" class="btn-download">Download Post</button>
+      <div id="status" class="status-message"></div>
+    </div>
+  </div>
+
+  <script src="../extract.js"></script>
+  <script src="../render.js"></script>
+  <script src="../epub.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

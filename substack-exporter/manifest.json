@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Substack Post Exporter",
+  "version": "2.0.0",
+  "description": "Export the open Substack post to PDF, EPUB, Markdown or plain text.",
+  "minimum_chrome_version": "102",
+  "permissions": ["activeTab", "scripting", "downloads", "storage"],
+  "host_permissions": ["https://substackcdn.com/*", "https://substack-post-media.s3.amazonaws.com/*"],
+  "icons": { "128": "icon128.png" },
+  "action": {
+    "default_title": "Substack Post Exporter",
+    "default_icon": "icon128.png",
+    "default_popup": "popup/popup.html"
+  }
+}
