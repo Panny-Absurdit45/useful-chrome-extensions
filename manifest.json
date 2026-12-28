@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Useful Chrome Extensions",
   "version": "1.0.0",
-  "description": "Color picker, document downloader and exporters for Gemini, Substack and Gmail in one side panel.",
+  "description": "Palette maker, document downloader and exporters for Gemini, Substack and Gmail in one side panel.",
   "minimum_chrome_version": "116",
   "permissions": ["sidePanel", "scripting", "storage", "downloads", "debugger"],
   "host_permissions": ["<all_urls>"],

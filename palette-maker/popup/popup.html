@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>Palette Maker</title>
+</head>
+<body>
+  <h1>Palette Maker</h1>
+  <button id="pick-btn" class="primary-btn">Pick a Pixel</button>
+  <p id="status" role="status"></p>
+
+  <section>
+    <header>
+      <h2>History</h2>
+      <button id="clear-btn" class="secondary-btn">Clear history</button>
+    </header>
+    <div id="history" class="colors"></div>
+  </section>
+
+  <section>
+    <header>
+      <h2>Palettes</h2>
+      <button id="new-btn" class="secondary-btn">New palette</button>
+    </header>
+    <div id="palettes"></div>
+  </section>
+
+  <footer>
+    <button id="export-btn" class="secondary-btn">Export colors.json</button>
+    <button id="import-btn" class="secondary-btn">Import</button>
+    <input id="import-file" type="file" accept=".json" hidden>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

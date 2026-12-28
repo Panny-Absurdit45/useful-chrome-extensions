@@ -1,18 +1,26 @@
 # <img src="icon128.png" width="40" align="absmiddle" alt="Icon"> - Useful Chrome Extensions
 
-A handful of small tools inside one Chrome extension. Click the icon to open the side panel, then pick a tab: Color Picker, Documents, Gemini, Substack or Gmail.
+A handful of small tools inside one Chrome extension. Click the icon to open the side panel, then pick a tab: Palette Maker, Documents, Gemini, Substack or Gmail.
 
 ## Features
 
-- **Color Picker** – pick a pixel color from the screen. The HEX code is copied and the last color is remembered.
+- **Palette Maker** – pick pixel colors from the screen, keep them in a history, pin the ones you like and sort them into named palettes. *(previously "color picker")*
 - **Documents** – scans the open page for PDF, EPUB, MOBI, TXT, DOCX and Google Drive files, and downloads the ones you select. Files you already downloaded are marked.
 - **Gemini** – exports the open chat, or several chats at once, to `.md`, `.txt`, `.csv` or `.json`, with or without the original formatting.
 - **Substack** – exports the open post to PDF, EPUB, Markdown or plain text. Formatting and links are optional.
 - **Gmail** – saves the emails of a conversation, or of a list, as PDF files.
 
-![Color Picker](screenshots/color-picker.png)
-
 ## Usage
+
+### Palette Maker
+
+Press **Pick a Pixel**: the HEX code is copied and added to the history. Click any color to copy it again.
+
+- Press **New palette**, rename it, and drag colors into it. From the history they are copied, between palettes they are moved.
+- **PIN** keeps a color in the history when you press **Clear history**. The history is never cleared on its own.
+- **Export colors.json** saves all your colors to a file, **Import** adds them back.
+
+![Palette Maker](screenshots/palette-maker.png)
 
 ### Documents
 

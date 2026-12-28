@@ -1,0 +1,83 @@
+body {
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 14px;
+  background-color: #181825;
+  color: #cdd6f4;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+h1 { margin: 0 0 12px; font-size: 15px; text-align: center; }
+h2 { margin: 0; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #a6adc8; }
+section { margin-bottom: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+button { cursor: pointer; border: none; }
+
+.primary-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #89b4fa;
+  color: #11111b;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.primary-btn:hover { background-color: #b4befe; }
+
+.secondary-btn {
+  background-color: #313244;
+  color: #cdd6f4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.secondary-btn:hover { background-color: #45475a; }
+
+#status { min-height: 16px; margin: 6px 0; font-size: 12px; text-align: center; }
+
+.palette { margin-bottom: 8px; }
+.palette header input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  color: #cdd6f4;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 2px 4px;
+}
+.palette header input:hover, .palette header input:focus { border-color: #45475a; }
+
+.colors {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 34px;
+  padding: 6px;
+  background-color: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 6px;
+}
+.colors.over { border-color: #89b4fa; }
+.colors:empty::before { content: attr(data-empty); font-size: 11px; color: #6c7086; line-height: 22px; }
+
+.color { display: flex; align-items: center; gap: 8px; cursor: grab; }
+.swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, .2);
+}
+.hex { flex: 1; font-family: ui-monospace, monospace; font-size: 13px; font-weight: 600; }
+
+/* Pin toggle: grey when off, bright blue when on */
+.pin { padding: 3px 8px; border-radius: 10px; font-size: 10px; font-weight: 700; background: #585b70; color: #cdd6f4; }
+.pin.on { background: #0a84ff; color: #fff; }
+
+.remove { background: transparent; color: #a6adc8; font-size: 16px; padding: 0 4px; }
+
+footer { display: flex; gap: 6px; justify-content: center; }
